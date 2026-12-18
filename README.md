@@ -1,4 +1,4 @@
-<a href="virgosites.com" target="_blank"><img src="assets/logo.svg" alt="Contattaci" height="150" width="100%"></a>
+<a href="https://virgosites.com" target="_blank"><img src="assets/logo.svg" alt="Contattaci" height="150" width="100%"></a>
 
 La software house che costruisce software
 e AI a misura della tua azienda.
