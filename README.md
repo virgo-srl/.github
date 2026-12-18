@@ -32,5 +32,5 @@ Raccontaci cosa vuoi migliorare: un processo, un configuratore, un passaggio tra
 
 <!-- BOTTONE CONTATTACI -->
 <a>
-  
+  <img src="assets/buttons/contattaci.svg" alt="Contattaci" width="190" height="44">
 </a>
