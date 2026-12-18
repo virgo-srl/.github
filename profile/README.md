@@ -1,4 +1,5 @@
-<a href="https://virgosites.com" target="_blank"><img src="assets/logo.svg" alt="Contattaci" height="150" width="100%"></a>
+<!-- LOGO -->
+<a href="https://virgosites.com" target="_blank"><img src="/assets/logo.svg" alt="Contattaci" height="150" width="100%"></a>
 
 La software house che costruisce software
 e AI a misura della tua azienda.
@@ -32,5 +33,5 @@ Raccontaci cosa vuoi migliorare: un processo, un configuratore, un passaggio tra
 
 <!-- BOTTONE CONTATTACI -->
 <a>
-  <img src="assets/buttons/contattaci.svg" alt="Contattaci" height="44">
+  <img src="/assets/buttons/contattaci.svg" alt="Contattaci" height="44">
 </a>
