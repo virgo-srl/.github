@@ -1,4 +1,4 @@
-# VIRGO SRL - People Beyond AI
+
 
 La software house che costruisce software
 e AI a misura della tua azienda.
@@ -32,5 +32,5 @@ Raccontaci cosa vuoi migliorare: un processo, un configuratore, un passaggio tra
 
 <!-- BOTTONE CONTATTACI -->
 <a>
-  <img src="assets/buttons/contattaci.svg" alt="Contattaci" width="190" height="44">
+  <img src="assets/buttons/contattaci.svg" alt="Contattaci" height="44">
 </a>
