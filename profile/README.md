@@ -32,6 +32,6 @@ Richiedi una prima audit sul tuo processo.
 Raccontaci cosa vuoi migliorare: un processo, un configuratore, un passaggio tra sistemi. Ti ricontattiamo entro pochi minuti per una prima consulenza gratuita, a Treviso, Roma, Pistoia o da remoto. Poi decidi tu se e come proseguire.
 
 <!-- BOTTONE CONTATTACI -->
-<a>
+<a href="https://virgosites.com/contatti">
   <img src="/assets/buttons/contattaci.svg" alt="Contattaci" height="44">
 </a>
